@@ -35,7 +35,7 @@ public class AuthorService {
     }
 
     public Author update(Author obj) {
-        Author newObj = findById(obj.getId());
+        var newObj = findById(obj.getId());
         updateData(newObj, obj);
         return repository.save(newObj);
     }
