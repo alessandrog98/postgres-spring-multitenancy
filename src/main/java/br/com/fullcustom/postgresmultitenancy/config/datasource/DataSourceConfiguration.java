@@ -1,17 +1,20 @@
 package br.com.fullcustom.postgresmultitenancy.config.datasource;
 
 import org.flywaydb.core.Flyway;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 import javax.annotation.PostConstruct;
 import javax.sql.DataSource;
+import java.util.stream.Collectors;
 
 @Configuration
 public class DataSourceConfiguration {
 
     private final DataSourceProperties dataSourceProperties;
 
+    @Autowired
     public DataSourceConfiguration(DataSourceProperties dataSourceProperties) {
         this.dataSourceProperties = dataSourceProperties;
     }

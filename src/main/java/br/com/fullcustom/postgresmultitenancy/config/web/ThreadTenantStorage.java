@@ -1,5 +1,9 @@
+<transcribed_source_code>
 package br.com.fullcustom.postgresmultitenancy.config.web;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class ThreadTenantStorage {
 
     private static ThreadLocal<String> currentTenant = new ThreadLocal<>();
@@ -18,3 +22,4 @@ public class ThreadTenantStorage {
         currentTenant.remove();
     }
 }
+</original_source_code>
