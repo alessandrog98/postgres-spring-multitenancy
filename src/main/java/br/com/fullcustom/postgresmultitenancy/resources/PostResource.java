@@ -9,12 +9,10 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
-import br.com.fullcustom.postgresmultitenancy.domain.Post;
-import br.com.fullcustom.postgresmultitenancy.services.PostService;
+import org.springframework.stereotype.Controller;
 
 @RestController
-@RequestMapping(value = "/posts")
+@Controller
 public class PostResource {
 
     @Autowired

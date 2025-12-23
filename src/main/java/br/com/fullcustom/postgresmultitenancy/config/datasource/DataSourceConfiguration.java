@@ -4,8 +4,8 @@ import org.flywaydb.core.Flyway;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
-import javax.annotation.PostConstruct;
-import javax.sql.DataSource;
+import jakarta.annotation.PostConstruct;
+import jakarta.sql.DataSource;
 
 @Configuration
 public class DataSourceConfiguration {

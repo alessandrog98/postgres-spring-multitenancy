@@ -4,7 +4,7 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.boot.jdbc.DataSourceBuilder;
 import org.springframework.stereotype.Component;
 
-import javax.sql.DataSource;
+import jakarta.sql.DataSource;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

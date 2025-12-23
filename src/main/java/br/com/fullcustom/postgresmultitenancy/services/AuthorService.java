@@ -21,7 +21,7 @@ public class AuthorService {
     }
 
     public Author findById(Long id) {
-        Optional<Author> obj = repository.findById(id);
+        var obj = repository.findById(id);
         return obj.orElseThrow(() -> new ObjectNotFoundException("Objeto não encontrado"));
     }
 
@@ -35,7 +35,7 @@ public class AuthorService {
     }
 
     public Author update(Author obj) {
-        Author newObj = findById(obj.getId());
+        var newObj = findById(obj.getId());
         updateData(newObj, obj);
         return repository.save(newObj);
     }
